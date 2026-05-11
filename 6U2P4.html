@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Quiz</title>
+  <style>
+    /* Body & container */
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      margin: 0;
+      padding: 40px 20px;
+      background: #f0f4f8;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+    }
+
+    .quiz-container {
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      max-width: 800px;
+      width: 100%;
+      transition: transform 0.3s ease;
+    }
+
+    .quiz-container:hover {
+      transform: translateY(-3px);
+    }
+
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 20px;
+      font-size: 26px;
+    }
+
+    p.question {
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #34495e;
+    }
+
+    label {
+      display: block;
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 10px 15px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      transition: background 0.3s, border-color 0.3s;
+    }
+
+    label:hover {
+      background: #e8f0fe;
+      border-color: #4a90e2;
+    }
+
+    input[type="radio"] {
+      margin-right: 10px;
+      accent-color: #4a90e2;
+    }
+
+    .correct {
+      background-color: #e6f7e6 !important;
+      border-color: #28a745 !important;
+      color: #155724;
+      font-weight: bold;
+    }
+
+    .wrong {
+      background-color: #fce8e6 !important;
+      border-color: #dc3545 !important;
+      color: #721c24;
+      font-weight: bold;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #4a90e2;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 15px;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #357ab8;
+    }
+
+    #result {
+      margin-top: 20px;
+      font-size: 20px;
+      text-align: center;
+      font-weight: 600;
+      color: #2c3e50;
+    }
+	
+	
+  </style>
+</head>
+<body>
+
+  <div class="quiz-container">
+    <h2>இரண்டாம் பருவம் - Part 4 </h2>
+    <form id="quiz">
+	
+	<div class="question-block">
+      <p class="question">1.  வழி + தடம் என்பதனைச் சேர்த்து எழுதக் கிடைக்கும் சொல் ______________.</p>
+      <label><input type="radio" name="q1" value="வழிதடம்">வழிதடம்</label>
+      <label><input type="radio" name="q1" value="வழித்தடம்">வழித்தடம்</label>
+	  <label><input type="radio" name="q1" value="வழிதிடம்">வழிதிடம்</label>
+	  <label><input type="radio" name="q1" value="வழித்திடம்">வழித்திடம்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">2. சிட்டுக்குருவி வாழ முடியாத பகுதி __________________.</p>
+      <label><input type="radio" name="q2" value="துருவப்பகுதி">துருவப்பகுதி</label>
+      <label><input type="radio" name="q2" value="இமயமலை">இமயமலை</label>
+	  <label><input type="radio" name="q2" value="இந்தியா">இந்தியா</label>
+      <label><input type="radio" name="q2" value="தமிழ்நாடு">தமிழ்நாடு</label><br>
+	</div>
+	
+	<div class="question-block">
+      <p class="question">3. கிழவனும் கடலும் ( The Oldman and the Sea ) என்னும் ஆங்கிலப் புதினம் தமிழில் மொழி பெயர்க்கப்பட்டு படக்கதையாக இங்குச் சுருக்கிக் கொடுக்கப்பட்டுள்ளது. இந்நூல் ___________ ஆம் ஆண்டு நோபல் பரிசு பெற்றது. இந்நூலின் ஆசிரியர் ______________________ ஆவார்.</p><br>
+      <label><input type="radio" name="q3" value="1934, ஜான் வெல்">1934, ஜான் வெல்</label>
+      <label><input type="radio" name="q3" value="1944, மிட்செல்">1944, மிட்செல்</label>
+	  <label><input type="radio" name="q3" value="1954, எர்னெஸ்ட் ஹெமிங்வே">1954, எர்னெஸ்ட் ஹெமிங்வே</label>
+      <label><input type="radio" name="q3" value="1964, டார்வின்">1964, டார்வின்</label><br>
+	</div>
+	
+	<div class="question-block">
+      <p class="question">4. கிழவனும் கடலும் ( The Oldman and the Sea ) என்னும் புதினம் பற்றிய சரியான கூற்று எது?</p><br>
+      <p>I. இயற்கைக்கும் மனிதனுக்கும் இடையே நடக்கும் போராட்டமே இந்தக் கதை. இக்கதையின் நாயகன் சாண்டியாகோ. வயது முதிர்ந்த மீனவர் அவர். முன்பெல்லாம் கடலுக்குச் சென்றால் மீன் இல்லாமல் திரும்பமாட்டார்.</p>
+	  <p>II. ஆனால், கடந்த எண்பத்து நான்கு நாள்களாக ஏனோ அவருக்கு ஒரு மீனும் கிடைக்கவில்லை.</p>
+	  <p>III. மனோலின் என்னும் சிறுவன் மீன்பிடிக்கக் கற்றுக்கொள்வதற்காக முதல் நாற்பது நாள்களும் அவருடன் கடலுக்கு வந்தான். அவன், அவருக்கு வேண்டிய உதவிகள் செய்ததோடு பேச்சுத்துணையாகவும் இருந்தான்.</p>
+	  <p>IV. அவரோடு கடலுக்குப் போனால் ஒரு மீனும் கிடைப்பதில்லை என்று அவனை வேறு படகிற்கு அனுப்பிவிட்டனர் அவனது பெற்றோர்.</p>
+	  <label><input type="radio" name="q4" value="I மட்டும் சரி">I மட்டும் சரி</label>
+      <label><input type="radio" name="q4" value="II மட்டும் சரி">II மட்டும் சரி</label>
+	  <label><input type="radio" name="q4" value="I, II, III மட்டும் சரி">I, II, III மட்டும் சரி</label>
+      <label><input type="radio" name="q4" value="I, II, III, IV அனைத்தும் சரி">I, II, III, IV அனைத்தும் சரி</label><br>
+	</div>
+	
+    <div class="question-block">
+      <p class="question">5. கிழவனும் கடலும் ( The Oldman and the Sea ) என்னும் புதினத்தில், சாண்டியாகோ – விற்கு எப்போது மீன் கிடைத்தது?</p>
+      <label><input type="radio" name="q5" value="அறுபத்து ஐந்தாவது நாள்">அறுபத்து ஐந்தாவது நாள்</label>
+      <label><input type="radio" name="q5" value="எழுபத்து ஐந்தாவது நாள்">எழுபத்து ஐந்தாவது நாள்</label>
+	  <label><input type="radio" name="q5" value="எண்பத்து ஐந்தாவது நாள்">எண்பத்து ஐந்தாவது நாள்</label>
+      <label><input type="radio" name="q5" value="தொண்ணூற்றி ஐந்தாவது நாள்">தொண்ணூற்றி ஐந்தாவது நாள்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">6. எழுத்துகள் ______________ வகைப்படும்.</p>
+      <label><input type="radio" name="q6" value="ஐந்து">ஐந்து</label>
+      <label><input type="radio" name="q6" value="நான்கு">நான்கு</label>
+	  <label><input type="radio" name="q6" value="இரண்டு">இரண்டு</label>
+      <label><input type="radio" name="q6" value="மூன்று">மூன்று</label><br>
+	</div>
+	
+    <div class="question-block">
+      <p class="question">7. முதல் எழுத்துகள் எத்தனை ?</p><br>
+	  <label><input type="radio" name="q7" value="10">10</label>
+      <label><input type="radio" name="q7" value="12">12</label>
+	  <label><input type="radio" name="q7" value="18">18</label>
+      <label><input type="radio" name="q7" value="30">30</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">8. சார்பு எழுத்துகள் _____________ வகைப்படும்.</p></br>
+      <label><input type="radio" name="q8" value="2">2</label>
+      <label><input type="radio" name="q8" value="5">5</label>
+	  <label><input type="radio" name="q8" value="8">8</label>
+      <label><input type="radio" name="q8" value="10">10</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">9. உயிர்மெய் – பற்றிய சரியான கூற்று எது?</p><br>
+	  <p>I. மெய் எழுத்துகளும் உயிர் எழுத்துகளும் ஒன்றுடன் ஒன்று சேர்வதால் உயிர்மெய் எழுத்துகள் தோன்றுகின்றன.</p>
+	  <p>II. உயிர்மெய் எழுத்தின் ஒலிவடிவம் மெய்யும் உயிரும் சேர்ந்ததாக இருக்கும்.</p>
+	  <p>III. வரிவடிவம் மெய்யெழுத்தை ஒத்திருக்கும். ஒலிக்கும் கால அளவு உயிர் எழுத்தை ஒத்திருக்கும்.</p>
+	  <p>IV. முதல் எழுத்துகளைச் சார்ந்து வருவதால் இவை சார்பெழுத்து வகையுள் அடங்கும்.</p>
+      <label><input type="radio" name="q9" value="I மட்டும் சரி">I மட்டும் சரி</label>
+      <label><input type="radio" name="q9" value="II மட்டும் சரி">II மட்டும் சரி</label>
+	  <label><input type="radio" name="q9" value="I, II, III மட்டும் சரி">I, II, III மட்டும் சரி</label>
+      <label><input type="radio" name="q9" value="I, II, III, IV அனைத்தும் சரி">I, II, III, IV அனைத்தும் சரி</label><br>
+	</div>
+	
+    <div class="question-block">
+      <p class="question">10. ஆய்தம் எழுத்து பற்றிய சரியான கூற்று எது?</p><br>
+	  <p>I. மூன்று புள்ளிகளை உடைய தனித்த வடிவம் பெற்றது. முப்புள்ளி, முப்பாற்புள்ளி, தனிநிலை, அஃகேனம் என்ற வேறு பெயர்களும் இதற்கு உண்டு.</p>
+	  <p>II. நுட்பமான ஒலிப்புமுறையை உடையது.</p>
+	  <p>III. தனக்குமுன் ஒரு குறில் எழுத்தையும் தனக்குப்பின் ஒரு வல்லின உயிர்மெய் எழுத்தையும் பெற்றுச் சொல்லின் இடையில் மட்டுமே வரும்.</p>
+	  <p>IV. தனித்து இயங்காது. முதல் எழுத்துகளாகிய உயிரையும், மெய்யையும் சார்ந்து இயங்குவதால் ஆய்த எழுத்து சார்பெழுத்து ஆகும்.</p>
+      <label><input type="radio" name="q10" value="I மட்டும் சரி">I மட்டும் சரி</label>
+      <label><input type="radio" name="q10" value="II மட்டும் சரி">II மட்டும் சரி</label>
+	  <label><input type="radio" name="q10" value="I, II, III மட்டும் சரி">I, II, III மட்டும் சரி</label>
+      <label><input type="radio" name="q10" value="I, II, III, IV அனைத்தும் சரி">I, II, III, IV அனைத்தும் சரி</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">11. கீழ்க்கண்ட கூற்றில் சரியானது எது?</p><br>
+	  <p>I. முதல் எழுத்துகள் மட்டும் இடம்பெறும் சொல் – ஆம்.</p>
+	  <p>II. முதல் எழுத்துகள் இடம்பெறாத சொல் – குருவி.</p>
+      <label><input type="radio" name="q11" value="I மட்டும் சரி">I மட்டும் சரி</label>
+      <label><input type="radio" name="q11" value="II மட்டும் சரி">II மட்டும் சரி</label>
+	  <label><input type="radio" name="q11" value="I, II இரண்டுமே சரி">I, II இரண்டுமே சரி</label>
+      <label><input type="radio" name="q11" value="I, II இரண்டுமே தவறு">I, II இரண்டுமே தவறு</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">12. இயல்பாகவே தோன்றி மறையும் பொருள்கள், அவற்றின் இயக்கம், அவை இயங்கும் இடம், இயங்கும் காலம் அனைத்தும் ஒன்றிணைந்ததே ______________ என்கிறோம்.</p><br>
+      <label><input type="radio" name="q12" value="செயற்கை">செயற்கை</label>
+      <label><input type="radio" name="q12" value="அழகு">அழகு</label>
+	  <label><input type="radio" name="q12" value="இயற்கை">இயற்கை</label>
+      <label><input type="radio" name="q12" value="இவற்றில் ஏதுமில்லை">இவற்றில் ஏதுமில்லை</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">13. தொடர்களைப் பிரித்து இரண்டு தொடர்களாக உள்ளது, சரியானவற்றைத் தேர்ந்தெடு.</p><br>
+	  <p>I. பல நாள்களாக மழை பெய்யாததால் பயிர்கள் வாடின.
+விடை: பல நாள்களாக மழை பெய்யவில்லை. பயிர்கள் வாடின.
+</p>
+	  <p>II. கபிலன் வேலை செய்ததால் களைப்பாக இருக்கிறான்.
+விடை: கபிலன் வேலை செய்தான். களைப்பாக இருக்கிறான்.
+</p>
+	  <p>III. இலக்கியா இனிமையாகப் பாடியதால் பரிசு பெற்றாள்.
+விடை: இலக்கியா இனிமையாகப் பாடினாள். பரிசு பெற்றாள்.
+</p>
+      <label><input type="radio" name="q13" value="I மட்டும் சரி">I மட்டும் சரி</label>
+      <label><input type="radio" name="q13" value="II மட்டும் சரி">II மட்டும் சரி</label>
+	  <label><input type="radio" name="q13" value="III மட்டும் சரி">III மட்டும் சரி</label>
+      <label><input type="radio" name="q13" value="I, II, III அனைத்தும் சரி">I, II, III அனைத்தும் சரி</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">14. கலைச் சொல் அறிவோம் – சரியானவற்றைத் தேர்ந்தெடு.</p><br>
+	  <p>I. கண்டம் - Continent</p>
+	  <p>II. தட்பவெப்பநிலை – Climate</p>
+	  <p>III. வானிலை - Weather</p>
+	  <p>IV. வலசை - Migration</p>
+      <label><input type="radio" name="q14" value="I, II மட்டும் சரி">I, II மட்டும் சரி</label>
+      <label><input type="radio" name="q14" value="II, III மட்டும் சரி">II, III மட்டும் சரி</label>
+	  <label><input type="radio" name="q14" value="III, IV மட்டும் சரி">III, IV மட்டும் சரி</label>
+      <label><input type="radio" name="q14" value="I, II, III, IV அனைத்தும் சரி">I, II, III, IV அனைத்தும் சரி</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">15. கலைச் சொல் அறிவோம் – சரியானவற்றைத் தேர்ந்தெடு.</p><br>
+	  <p>I. கண்டம் - Continent</p>
+	  <p>II. புகலிடம் – Sanctuary</p>
+	  <p>III. புவிஈர்ப்புப்புலம் - Gravitational Field</p>
+	  <p>IV. வலசை - Migration</p>
+      <label><input type="radio" name="q15" value=" I, II மட்டும் சரி"> I, II மட்டும் சரி</label>
+      <label><input type="radio" name="q15" value="II, III மட்டும் சரி">II, III மட்டும் சரி</label>
+	  <label><input type="radio" name="q15" value="III, IV மட்டும் சரி">III, IV மட்டும் சரி</label>
+      <label><input type="radio" name="q15" value="I, II, III, IV அனைத்தும் சரி">I, II, III, IV அனைத்தும் சரி</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">16. அறநூல்களில் ‘உலகப் பொது மறை’ என்று போற்றப்படும் சிறப்புப் பெற்ற நூல் எது?</p><br>
+      <label><input type="radio" name="q16" value="திருக்குறள்">திருக்குறள்</label>
+      <label><input type="radio" name="q16" value="நான்மணிக்கடிகை">நான்மணிக்கடிகை</label>
+	  <label><input type="radio" name="q16" value="இன்னா நாற்பது">இன்னா நாற்பது</label>
+      <label><input type="radio" name="q16" value="திரிகடுகம்">திரிகடுகம்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">17. ஏழு சொற்களில் மனிதர்களுக்கு அறத்தைக் கற்றுத்தரும் நூல் எது?</p>
+      <label><input type="radio" name="q17" value="திருக்குறள்">திருக்குறள்</label>
+      <label><input type="radio" name="q17" value="நான்மணிக்கடிகை">நான்மணிக்கடிகை</label>
+	  <label><input type="radio" name="q17" value="இன்னா நாற்பது">இன்னா நாற்பது</label>
+      <label><input type="radio" name="q17" value="திரிகடுகம்">திரிகடுகம்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">18.  ______________ எழுத்துகளுக்குத் தொடக்கம்.</p>
+      <label><input type="radio" name="q18" value="அந்தாதியே">அந்தாதியே</label>
+      <label><input type="radio" name="q18" value="அந்தமே">அந்தமே</label>
+	  <label><input type="radio" name="q18" value="ஆதியே">ஆதியே</label>
+      <label><input type="radio" name="q18" value="அகரமே">அகரமே</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">19. கீழ்க்கண்டவற்றுள் திருக்குறள் உடன் பொருந்தியது எது?</p><br>
+	  <p>I. அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு – கடவுள் வாழ்த்து</p>
+	  <p>II. விண்இன்று பொய்ப்பின் விரிநீர் வியனுலகத்து உள்நின்று உடற்றும் பசி – வான் சிறப்பு</p>
+	  <p>III. செயற்கரிய செய்வார் பெரியர் சிறியர் செயற்கரிய செய்கலா தார் – நீத்தார் பெருமை</p>
+	  <p>IV. தம்மின்தம் மக்கள் அறிவுடைமை மாநிலத்து மன்னுயிர்க்கு எல்லாம் இனிது – மக்கட்பேறு</p>
+      <label><input type="radio" name="q19" value="I, II மட்டும் சரி">I, II மட்டும் சரி</label>
+      <label><input type="radio" name="q19" value="II, III மட்டும் சரி">II, III மட்டும் சரி</label>
+	  <label><input type="radio" name="q19" value="III, IV மட்டும் சரி">III, IV மட்டும் சரி</label>
+      <label><input type="radio" name="q19" value="I, II, III, IV அனைத்தும் சரி">I, II, III, IV அனைத்தும் சரி</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">20. கீழ்க்கண்டவற்றுள் திருக்குறள் உடன் பொருந்தியது எது?</p><br>
+	  <p>I. ஈன்ற பொழுதின் பெரிதுவக்கும் தன்மகனைச் சான்றோன் எனக்கேட்ட தாய் – மக்கட்பேறு</p>
+	  <p>II. கெடுப்பதூஉம் கெட்டார்க்குச் சார்வாய்மற்று ஆங்கே எடுப்பதூஉம் எல்லாம் மழை – வான் சிறப்பு</p>
+	  <p>III. அன்பிலார் எல்லாம் தமக்குரியர் அன்புடையார் என்பும் உரியர் பிறர்க்கு – அன்புடைமை</p>
+	  <p>IV. பணிவுடையன் இன்சொலன் ஆதல் ஒருவற்கு அணியல்ல மற்றுப் பிற – இனியவை கூறல்</p>
+      <label><input type="radio" name="q20" value="I, II மட்டும் சரி">I, II மட்டும் சரி</label>
+      <label><input type="radio" name="q20" value="II, III மட்டும் சரி">II, III மட்டும் சரி</label>
+	  <label><input type="radio" name="q20" value="III, IV மட்டும் சரி">III, IV மட்டும் சரி</label>
+      <label><input type="radio" name="q20" value="I, II, III, IV அனைத்தும் சரி">I, II, III, IV அனைத்தும் சரி</label><br>
+	</div>
+
+    
+  <button type="button" onclick="checkAnswers()">சரிபார்க்கவும்</button>
+  
+  </form>
+
+
+<h3 id="result"></h3>
+
+</div>
+
+  <script>
+function checkAnswers() {
+  let score = 0;
+
+  const answers = {
+    q1: "வழித்தடம்",
+    q2: "துருவப்பகுதி",
+    q3: "1954, எர்னெஸ்ட் ஹெமிங்வே",
+    q4: "I, II, III, IV அனைத்தும் சரி",
+    q5: "எண்பத்து ஐந்தாவது நாள்",
+    q6: "இரண்டு",
+    q7: "30",
+    q8: "10",
+    q9: "I, II, III, IV அனைத்தும் சரி",
+    q10: "I, II, III, IV அனைத்தும் சரி",
+    q11: "I, II இரண்டுமே சரி",
+    q12: "இயற்கை",
+    q13: "I, II, III அனைத்தும் சரி",
+    q14: "I, II, III, IV அனைத்தும் சரி",
+    q15: "I, II, III, IV அனைத்தும் சரி",
+    q16: "திருக்குறள்",
+    q17: "திருக்குறள்",
+    q18: "அகரமே",
+    q19: "I, II, III, IV அனைத்தும் சரி",
+    q20: "I, II, III, IV அனைத்தும் சரி"
+  };
+
+  let unanswered = [];
+
+  // ✅ Step 1: Check unanswered மட்டும்
+  for (let q in answers) {
+    let selected = document.querySelector(`input[name="${q}"]:checked`);
+    if (!selected) {
+      unanswered.push(q);
+    }
+  }
+
+  // 🚨 If any unanswered → STOP here
+  if (unanswered.length > 0) {
+    document.getElementById("result").style.color = "red";
+    document.getElementById("result").innerText =
+      "தயவுசெய்து அனைத்து கேள்விகளுக்கும் பதிலளிக்கவும்! விடுபட்டவை: " +
+      unanswered.join(", ");
+    return;
+  }
+
+  // ✅ Step 2: Now do highlighting + score
+  for (let q in answers) {
+    let options = document.querySelectorAll(`input[name="${q}"]`);
+
+    options.forEach(option => {
+      let label = option.parentElement;
+      label.classList.remove("correct", "wrong");
+
+      if (option.value === answers[q]) {
+        label.classList.add("correct");
+      }
+
+      if (option.checked) {
+        if (option.value === answers[q]) {
+          score++;
+        } else {
+          label.classList.add("wrong");
+        }
+      }
+    });
+  }
+
+  // ✅ Final score
+  document.getElementById("result").style.color = "green";
+  document.getElementById("result").innerText =
+    "உங்கள் மதிப்பெண்: " + score + "/" + Object.keys(answers).length;
+}
+
+</script>
+</body>
+</html>
